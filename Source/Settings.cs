@@ -1,8 +1,5 @@
-using System;
-using System.Linq;
 using UnityEngine;
 using Verse;
-using Verse.Noise;
 
 namespace HeatMap
 {
@@ -24,7 +21,7 @@ namespace HeatMap
 		public float outdoorThermometerTop = 8f;
 		public bool showTemperatureOverRooms = true;
 		
-		public bool useCustomRange = true;
+		public bool useCustomRange = false;
 		public int customRangeMin = 11;
 		public int customRangeMax = 31;
 		public int customRangeComfortMin = 19; //needs investigation

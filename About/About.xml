@@ -3,7 +3,7 @@
   <name>HeatMap (Continued) (1.6 Temp)</name>
   <author>EpicDuck</author>
   <packageId>epicduck.rimworld.heatmap</packageId>
-  <modVersion>0.1.0</modVersion>
+  <modVersion>1.6.0</modVersion>
   <steamAppId>0</steamAppId>
   <supportedVersions>
     <li>1.6</li>
@@ -16,17 +16,19 @@
       <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
     </li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-  </loadAfter>
   <incompatibleWith>
     <li>Syrus.HeatMap</li>
     <li>falconne.HeatMap</li>
   </incompatibleWith>
-  <url>
-  </url>
-  <description>Temporary version of 'HeatMap (Continued)', 1.6 ready, without HugsLib dependency.
+  <url>https://github.com/mb80/HeatMap</url>
+  <description>
+    A temperature overlay mod for Rimworld. This is a replacement for 
+    [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2552838384]Heat Map (Continued)[/url] - thx @Syrus
+
+    This version is [b]ready for Rimworld 1.6[/b]!
     
-You can contact me, I'm epicduck23 on Discord and Twitch.
+    This the dependency HugsLib has been removed, so Mod-Options panel is different.
+
+    You can contact me here via Steam Workshop and I'm epicduck23 on Discord and Twitch.
   </description>
 </ModMetaData>
