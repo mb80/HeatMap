@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest>
+  <identifier>epicduck.rimworld.heatmap</identifier>
+  <version>0.1.0</version>
+  <targetVersions>
+    <li>1.6.0</li>
+  </targetVersions>
+  <dependencies>
+  </dependencies>
+  <incompatibleWith>
+    <li>Syrus.HeatMap</li>
+    <li>falconne.HeatMap</li>
+  </incompatibleWith>
+  <loadBefore>
+  </loadBefore>
+  <loadAfter>
+  </loadAfter>
+  <manifestUri>
+  </manifestUri>
+  <downloadUri>
+  </downloadUri>
+</Manifest>

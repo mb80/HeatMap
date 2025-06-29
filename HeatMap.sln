@@ -1,0 +1,31 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2042
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{e14a4cf0-125f-456a-a3f5-641bcbd1099d}") = "HeatMap", "Source\HeatMap.csproj", "{39b2a69b-9488-47ce-9865-77960130fdf5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|Any CPU = Release|Any CPU
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39b2a69b-9488-47ce-9865-77960130fdf5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39b2a69b-9488-47ce-9865-77960130fdf5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39b2a69b-9488-47ce-9865-77960130fdf5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39b2a69b-9488-47ce-9865-77960130fdf5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {e14a4cf0-125f-456a-a3f5-641bcbd1099d}
+	EndGlobalSection
+	GlobalSection(MonoDevelopProperties) = preSolution
+		Policies = $0
+		$0.DotNetNamingPolicy = $1
+		$1.DirectoryNamespaceAssociation = None
+		$1.ResourceNamePolicy = FileFormatDefault
+		version = 1.0
+	EndGlobalSection
+EndGlobal
