@@ -4,7 +4,7 @@
   <author>EpicDuck</author>
   <packageId>epicduck.rimworld.heatmap</packageId>
   <modVersion>1.6.0</modVersion>
-  <steamAppId>0</steamAppId>
+  <steamAppId>3511933508</steamAppId>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
@@ -27,7 +27,7 @@
 
     This version is [b]ready for Rimworld 1.6[/b]!
     
-    This the dependency HugsLib has been removed, so Mod-Options panel is different.
+    The dependency HugsLib has been removed, so Mod-Options panel is different.
 
     You can contact me here via Steam Workshop and I'm epicduck23 on Discord and Twitch.
   </description>
